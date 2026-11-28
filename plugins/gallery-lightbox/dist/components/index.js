@@ -87,6 +87,28 @@ const inline = `
   // ao trocar de página com o visualizador aberto, fecha
   document.addEventListener("nav", close);
 
+  // Páginas com tema fixo (slug -> tema). Não mexe na preferência salva da pessoa:
+  // ao sair da página o tema escolhido volta.
+  var FORCED = { "grupos/tulipa-negra": "dark" };
+  function userTheme() {
+    var t = null;
+    try { t = localStorage.getItem("theme"); } catch (e) {}
+    if (t === "dark" || t === "light") return t;
+    return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  }
+  function applyTheme() {
+    var slug = document.body && document.body.dataset.slug;
+    var want = FORCED[slug] || userTheme();
+    var root = document.documentElement;
+    if (root.getAttribute("saved-theme") === want) return;
+    root.setAttribute("saved-theme", want);
+    document.body.classList.remove("theme-dark", "theme-light");
+    document.body.classList.add("theme-" + want);
+    document.dispatchEvent(new CustomEvent("themechange", { detail: { theme: want } }));
+  }
+  document.addEventListener("nav", applyTheme);
+  applyTheme();
+
   // Explorador: na primeira visita (por navegador), abre todas as pastas.
   // Depois disso o estado aberto/fechado escolhido pela pessoa é respeitado.
   function expandAll(tries) {
