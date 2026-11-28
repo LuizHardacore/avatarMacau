@@ -1489,7 +1489,26 @@ html.mapa-aberto {
 // Página "Tulipa Negra": modo escuro forçado, acento vermelho e tulipa ao fundo
 // (o modo escuro é aplicado também por script em plugins/gallery-lightbox)
 // ---------------------------------------------------------------------------
+// a mesma paleta vai também para o elemento raiz: a barra de rolagem da janela e
+// variáveis calculadas na raiz (como --line, a cor das bordas) dependem dele
+:root:has(body[data-slug="grupos/tulipa-negra"]) {
+  --light: #120d0d;
+  --lightgray: #2d2121;
+  --gray: #8f7878;
+  --darkgray: #d8cccc;
+  --dark: #f5eeee;
+  --secondary: #ff5a5a;
+  --tertiary: #ff8f8f;
+  --highlight: rgba(245, 24, 24, 0.16);
+  --textHighlight: #f5181855;
+  --soft: color-mix(in srgb, var(--secondary) 12%, transparent);
+  --line: var(--lightgray);
+  --earth: #ff5a5a;
+  color-scheme: dark;
+}
+
 body[data-slug="grupos/tulipa-negra"] {
+  --line: var(--lightgray);
   --light: #120d0d;
   --lightgray: #2d2121;
   --gray: #8f7878;
@@ -1551,11 +1570,12 @@ body[data-slug="grupos/tulipa-negra"] {
 :root.tema-suave body *::before,
 :root.tema-suave body *::after {
   transition:
-    background-color 0.7s ease,
-    color 0.7s ease,
-    border-color 0.7s ease,
-    fill 0.7s ease,
-    stroke 0.7s ease !important;
+    background-color 1.4s ease,
+    color 1.4s ease,
+    border-color 1.4s ease,
+    fill 1.4s ease,
+    stroke 1.4s ease,
+    scrollbar-color 1.4s ease !important;
 }
 
 // o grafo é recriado a cada página: entra com um fade em vez de aparecer de repente
@@ -1564,7 +1584,7 @@ body[data-slug="grupos/tulipa-negra"] {
 }
 
 .graph .graph-outer {
-  transition: border-color 0.5s ease;
+  transition: border-color 1.4s ease;
 }
 
 @media (prefers-reduced-motion: reduce) {

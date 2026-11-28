@@ -107,7 +107,7 @@ const inline = `
     if (lastForced !== null && forced !== lastForced) {
       root.classList.add("tema-suave");
       clearTimeout(fadeTimer);
-      fadeTimer = setTimeout(function () { root.classList.remove("tema-suave"); }, 1100);
+      fadeTimer = setTimeout(function () { root.classList.remove("tema-suave"); }, 1800);
     }
     lastForced = forced;
     if (root.getAttribute("saved-theme") === want) return;
