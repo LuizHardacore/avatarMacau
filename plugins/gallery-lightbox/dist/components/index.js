@@ -96,10 +96,20 @@ const inline = `
     if (t === "dark" || t === "light") return t;
     return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
   }
+  var lastForced = null;
+  var fadeTimer = null;
   function applyTheme() {
     var slug = document.body && document.body.dataset.slug;
     var want = FORCED[slug] || userTheme();
     var root = document.documentElement;
+    // ao entrar/sair de uma página de tema fixo, as cores mudam com uma transição suave
+    var forced = !!FORCED[slug];
+    if (lastForced !== null && forced !== lastForced) {
+      root.classList.add("tema-suave");
+      clearTimeout(fadeTimer);
+      fadeTimer = setTimeout(function () { root.classList.remove("tema-suave"); }, 1100);
+    }
+    lastForced = forced;
     if (root.getAttribute("saved-theme") === want) return;
     root.setAttribute("saved-theme", want);
     document.body.classList.remove("theme-dark", "theme-light");
