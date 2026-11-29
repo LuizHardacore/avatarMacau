@@ -1600,3 +1600,8 @@ body[data-slug="grupos/tulipa-negra"] {
     transition: none !important;
   }
 }
+
+// Tulipa Negra: a faixa decorativa do topo fica toda vermelha
+body[data-slug="grupos/tulipa-negra"]::before {
+  background: #ff5a5a;
+}
