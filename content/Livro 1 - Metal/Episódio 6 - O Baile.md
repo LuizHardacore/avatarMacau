@@ -18,7 +18,7 @@ Rava, Xiāoyín e Min fogem da festa para sabotar o foguete. Xiāoyín faz uma t
 
 Hana na festa anuncia o desaparecimento de seu pai ao gritar com sua mãe na frente de um jornalista. 
 
-Macau usa o colar da tribo da água e é notado por um dobrador de água misterioso. Macau diz ao Monge Toofan que fara o treinamento se seus amigos puderem vir junto e convence Kyung a deixar que lance o foguete.
+Macau usa o colar da tribo da água e é notado por um dobrador de água misterioso. Macau diz ao [[Monge Toofan]] que fara o treinamento se seus amigos puderem vir junto e convence Kyung a deixar que lance o foguete.
 
 O mar está agitado e a Lua brilha intensamente.
 

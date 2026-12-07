@@ -1,6 +1,6 @@
 **SESSÃO:**  
 
-Toofan acorda e auxilia o grupo que derrota Tau sem dificuldades. Tau não se mantém fiel a Achak e acredita no espírito não importa oque digam. Chang chega apenas para tau cuspir em sua cara quando ele se aproxima.
+Toofan acorda e auxilia o grupo que derrota Tau sem dificuldades. Tau não se mantém fiel a [[Achak da Tribo da Água do Norte|Achak]] e acredita no espírito não importa oque digam. [[Chang|Chang]] chega apenas para tau cuspir em sua cara quando ele se aproxima.
 
 O grupo decidi fugir depois que Binh os proíbe de ir atrás de Achak sozinho, min e Macau quebram um buraco em todos os andares levando tau junto e causando o colapso de todo o prédio. Eles vão até onde deixaram Achak preso mas descobre que ele escapou.
 

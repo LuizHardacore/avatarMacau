@@ -1,0 +1,1 @@
+A mãe ambiciosa e implacável de [[Hana do Clã Daimyo|Hana]], atual matriarca do clã Daimyo. Haruka tem grandes expectativas de sua única filha, ela considera a rebeldia da filha uma fase. Durante o tribunal no início do Livro 2 Haruka pagou um advogado para limpar o nome de sua família.

@@ -13,7 +13,7 @@ Os jogadores começam no parque Avatar Korra e meditam junto com sora sobre o pr
 Tiveram uma visão e viram a Korra
 Macau decide construir uma estátua em frente a torre da [[Corporação Repolho|corporação repolho]] para anunciar a todos o novo [[Time Avatar|time Avatar]]. Ele recupera sua dobra. No dia seguinte a estatua sai nos jornais e causa polêmica.
 
-Toofan espera o grupo na ilha do templo do ar com o professor de dominação de fogo, o mestre Akio. Hana desafia Akio para um Agni Kai e perde por ser impulsiva demais mas é parabenizada por Akio mesmo assim. Akio repara a dobra de fumaça de Xiāoyín e o adverte a ser cuidadoso com ela. Akio orienta Macau, Hana e Xiāoyín a realizar o exercício da folha até o amanhecer.
+Toofan espera o grupo na ilha do templo do ar com o professor de dominação de fogo, o mestre [[Akio]]. Hana desafia Akio para um Agni Kai e perde por ser impulsiva demais mas é parabenizada por Akio mesmo assim. Akio repara a dobra de fumaça de Xiāoyín e o adverte a ser cuidadoso com ela. Akio orienta Macau, Hana e Xiāoyín a realizar o exercício da folha até o amanhecer.
 
 Um telegrama da tia Meifang informa quem tem alguém na sua casa esperando por Rava, esse alguém é [[Tahani]] uma monja do templo do ar de Rava que pede que ela volte para casa e condena suas escolhas em [[Cidade República|cidade república]]. Sem sucesso Tahani vai embora e Rava confessa sobre sua fuga de casa para o grupo.
 

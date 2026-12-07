@@ -1,0 +1,3 @@
+**SESSÃO:**  
+
+O Time Avatar invade a prefeitura mascarado para seguir as pistas de Tau. Eles encontram alguém trabalhando até tarde, e uma fita de segurança que mostra Achak e Tau se encontrando com alguém da Prefeitura. Quando a pessoa misteriosa se aproxima do grupo eles encontram uma passagem secreta no porão que leva a um túnel a muitos quilômetros de profundidade. O Time é seguido até lá e quebra as cordas do elevador para impedir a chegada do estranho. [[Min]] perde uma perna no processo e Macau leva ela para o hospital, o estranho fica preso dentro do elevador. Hana e Xiāoyín abrem a porta do túnel com dobra de fumaça.

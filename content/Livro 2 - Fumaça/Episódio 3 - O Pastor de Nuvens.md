@@ -1,0 +1,3 @@
+**SESSÃO:**
+
+Min, Hana e Yanli vencem a luta na frente da prefeitura e vão atrás do resto do time Avatar nos fundos, lá eles encontram um cartaz de uma rádio local procurando um "pastor de nuvens". Eles vão até o bisão voador onde Toofan os encontra preocupado. Eles decidem ir até a rádio pois Xiāoyín suspeita que pode ter algo haver com seu irmão que gostava de manipular nuvens, lá eles encontram o dono da rádio república, Senhor República, que concorda em trocar informações sobre o último pastor de ovelhas por uma entrevista com Macau e alguém para preencher a vaga.  
